@@ -1,4 +1,4 @@
-# Figmentnetworks
+# Figment
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -65,4 +65,126 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 Figmentnetworks is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/figmentnetworks
+
+**Areas:** Staking · API · Developer · Ethereum · Solana · Polkadot
+
+## Figment on APIs.io
+
+Everything profiled for Figment is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/figmentnetworks/](https://apis.io/providers/figmentnetworks/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [Figment API](https://apis.io/apis/figmentnetworks/figment-api/) — Staking and blockchain data APIs provided by Figment.
+- [Figment Addresses API](https://apis.io/apis/figmentnetworks/figmentnetworks-addresses-api/) — The Addresses API from Figment, for addresses.
+- [Figment Avalanche API](https://apis.io/apis/figmentnetworks/figmentnetworks-avalanche-api/) — The Avalanche API from Figment, for avalanche.
+- [Figment Blockfrost Projects API](https://apis.io/apis/figmentnetworks/figmentnetworks-blockfrost-projects-api/) — The Blockfrost Projects API from Figment, for blockfrost projects.
+- [Figment Cardano API](https://apis.io/apis/figmentnetworks/figmentnetworks-cardano-api/) — The Cardano API from Figment, for cardano.
+- [Figment Cosmos API](https://apis.io/apis/figmentnetworks/figmentnetworks-cosmos-api/) — The Cosmos API from Figment, for cosmos.
+- [Figment Ethereum API](https://apis.io/apis/figmentnetworks/figmentnetworks-ethereum-api/) — The Ethereum API from Figment, for ethereum.
+- [Figment NEAR API](https://apis.io/apis/figmentnetworks/figmentnetworks-near-api/) — The NEAR API from Figment, for near.
+- [Figment Polkadot API](https://apis.io/apis/figmentnetworks/figmentnetworks-polkadot-api/) — The Polkadot API from Figment, for polkadot.
+- [Figment Polygon API](https://apis.io/apis/figmentnetworks/figmentnetworks-polygon-api/) — The Polygon API from Figment, for polygon.
+- [Figment Rewards API](https://apis.io/apis/figmentnetworks/figmentnetworks-rewards-api/) — The Rewards API from Figment, for rewards.
+- [Figment Solana API](https://apis.io/apis/figmentnetworks/figmentnetworks-solana-api/) — The Solana API from Figment, for solana.
+- [Figment Stablecoins API](https://apis.io/apis/figmentnetworks/figmentnetworks-stablecoins-api/) — The Stablecoins API from Figment, for stablecoins.
+- [Figment Statements API](https://apis.io/apis/figmentnetworks/figmentnetworks-statements-api/) — The Statements API from Figment, for statements.
+- [Figment Sui API](https://apis.io/apis/figmentnetworks/figmentnetworks-sui-api/) — The Sui API from Figment, for sui.
+- [Figment Validators API](https://apis.io/apis/figmentnetworks/figmentnetworks-validators-api/) — The Validators API from Figment, for validators.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Figment Agentic Access](https://apis.io/agentic-access/figmentnetworks/figmentnetworks-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Figmentnetworks Context](https://apis.io/jsonld/figmentnetworks/figmentnetworks-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Figment API Rules](https://apis.io/rules/figmentnetworks/figmentnetworks-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Figment Authentication](https://apis.io/security/figmentnetworks/figmentnetworks-authentication/)
+- [Figment Domain Security](https://apis.io/security/figmentnetworks/figmentnetworks-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://docs.figment.io)
+- [Getting started](https://docs.figment.io/reference/getting-started-1)
+- [Trust centre](https://trust.figment.io/)
+- [Privacy policy](https://figment.io/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 39.3** — developing · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 54.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 14.9 |
+
+**Agent readiness 37.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/figmentnetworks/](https://apis.io/providers/figmentnetworks/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Figment: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/figmentnetworks/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
